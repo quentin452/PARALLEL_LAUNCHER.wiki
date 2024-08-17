@@ -1,0 +1,1 @@
+- Can compile using Cmake on windows x64
